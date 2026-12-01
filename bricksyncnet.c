@@ -430,8 +430,8 @@ int bsTrackerAccumResult( bsContext *context, bsTracker *tracker, int httpresult
       context->bricklink.webhttpshttp = httpOpen( &context->tcp, context->bricklink.webaddress, 443, HTTP_CONNECTION_FLAGS_KEEPALIVE | HTTP_CONNECTION_FLAGS_PIPELINING | HTTP_CONNECTION_FLAGS_SSL );
       context->bricklink.accounthttp = httpOpen( &context->tcp, context->bricklink.accountaddress, 443, HTTP_CONNECTION_FLAGS_KEEPALIVE | HTTP_CONNECTION_FLAGS_PIPELINING | HTTP_CONNECTION_FLAGS_SSL );
     }
-    context->brickowl.http = httpOpen( &context->tcp, context->brickowl.apiaddress, 443, HTTP_CONNECTION_FLAGS_KEEPALIVE | HTTP_CONNECTION_FLAGS_PIPELINING | HTTP_CONNECTION_FLAGS_SSL );
-    
+    context->brickowl.http = httpOpen( &context->tcp, BS_BRICKOWL_API_SERVER, 443, HTTP_CONNECTION_FLAGS_KEEPALIVE | HTTP_CONNECTION_FLAGS_PIPELINING | HTTP_CONNECTION_FLAGS_SSL );
+   
     error:
 
     tracker->failureflag = 1;
